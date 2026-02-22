@@ -1,0 +1,2 @@
+This is Practical No. 2.
+Git and GitHub basic commands.
